@@ -27,12 +27,12 @@ export default function DepartmentCard({ department }) {
 
   return (
     <motion.article
-      className="group flex flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm"
+      className="group flex h-full flex-col overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm sm:rounded-2xl"
       initial="rest"
       whileHover="hover"
       variants={hoverLift}
     >
-      <div className="relative h-44 overflow-hidden bg-hospital-50">
+      <div className="relative h-36 overflow-hidden bg-hospital-50 sm:h-40 md:h-44">
         <motion.img
           src={department.image}
           alt={department.name}
@@ -45,15 +45,15 @@ export default function DepartmentCard({ department }) {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-hospital-900/40 to-transparent" />
         <motion.div
-          className="absolute bottom-3 left-3 flex h-10 w-10 items-center justify-center rounded-xl bg-white/95 text-hospital-600 shadow-sm"
+          className="absolute bottom-2 left-2 flex h-9 w-9 items-center justify-center rounded-lg bg-white/95 text-hospital-600 shadow-sm sm:bottom-3 sm:left-3 sm:h-10 sm:w-10 sm:rounded-xl"
           whileHover={{ rotate: 8, scale: 1.08 }}
         >
-          <Icon className="h-5 w-5" />
+          <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
         </motion.div>
       </div>
-      <div className="flex flex-1 flex-col p-5">
-        <h3 className="text-lg font-semibold text-slate-900">{department.name}</h3>
-        <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">
+      <div className="flex flex-1 flex-col p-4 sm:p-5">
+        <h3 className="text-base font-semibold text-slate-900 sm:text-lg">{department.name}</h3>
+        <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate-600 sm:mt-2">
           {department.description}
         </p>
       </div>

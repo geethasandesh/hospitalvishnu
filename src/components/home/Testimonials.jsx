@@ -5,7 +5,7 @@ import { StaggerContainer, StaggerItem } from "../motion/Stagger";
 
 export default function Testimonials() {
   return (
-    <section className="border-y border-hospital-100 bg-hospital-700 py-16 md:py-20">
+    <section className="section-y border-y border-hospital-100 bg-hospital-700">
       <div className="container-site">
         <SectionHeading
           eyebrow="Patient Stories"
@@ -15,11 +15,11 @@ export default function Testimonials() {
           light
         />
 
-        <StaggerContainer className="grid gap-6 md:grid-cols-3">
+        <StaggerContainer className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {testimonials.map((item) => (
             <StaggerItem key={item.id}>
               <motion.blockquote
-                className="rounded-2xl bg-white/10 p-6 backdrop-blur-sm"
+                className="h-full rounded-xl bg-white/10 p-5 backdrop-blur-sm sm:rounded-2xl sm:p-6"
                 whileHover={{ y: -4, backgroundColor: "rgba(255,255,255,0.14)" }}
                 transition={{ duration: 0.25 }}
               >

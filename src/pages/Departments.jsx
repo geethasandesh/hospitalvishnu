@@ -13,8 +13,8 @@ export default function Departments() {
         breadcrumb="Home / Departments"
       />
 
-      <section className="container-site py-14 md:py-16">
-        <StaggerContainer className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <section className="container-site py-10 sm:py-14 md:py-16">
+        <StaggerContainer className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
           {departments.map((dept) => (
             <StaggerItem key={dept.id}>
               <DepartmentCard department={dept} />

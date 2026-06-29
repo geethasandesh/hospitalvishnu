@@ -5,7 +5,7 @@ import { hoverLift } from "../../lib/motion";
 export default function DoctorCard({ doctor }) {
   return (
     <motion.article
-      className="overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm"
+      className="h-full overflow-hidden rounded-xl border border-slate-100 bg-white shadow-sm sm:rounded-2xl"
       initial="rest"
       whileHover="hover"
       variants={hoverLift}
@@ -22,13 +22,13 @@ export default function DoctorCard({ doctor }) {
           }}
         />
       </div>
-      <div className="p-5">
+      <div className="p-4 sm:p-5">
         <p className="text-xs font-semibold uppercase tracking-wider text-hospital-600">
           {doctor.department}
         </p>
-        <h3 className="mt-1 text-lg font-semibold text-slate-900">{doctor.name}</h3>
+        <h3 className="mt-1 text-base font-semibold text-slate-900 sm:text-lg">{doctor.name}</h3>
         <p className="mt-1 text-sm text-slate-500">{doctor.qualification}</p>
-        <p className="mt-3 text-sm text-slate-600">
+        <p className="mt-2 text-sm text-slate-600 sm:mt-3">
           <span className="font-medium text-slate-700">Experience:</span>{" "}
           {doctor.experience}
         </p>

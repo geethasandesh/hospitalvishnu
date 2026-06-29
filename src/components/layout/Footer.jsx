@@ -25,7 +25,7 @@ export default function Footer() {
 
   return (
     <footer className="border-t border-slate-200 bg-slate-900 text-slate-300">
-      <StaggerContainer className="container-site grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
+      <StaggerContainer className="container-site grid gap-8 py-10 sm:grid-cols-2 sm:gap-10 sm:py-14 lg:grid-cols-4">
         <StaggerItem>
           <div className="mb-4 flex items-center gap-3">
             <img
@@ -141,9 +141,9 @@ export default function Footer() {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <div className="container-site flex flex-col items-center justify-between gap-2 py-5 text-xs text-slate-500 sm:flex-row">
-          <p>© {year} {siteConfig.name}. All rights reserved.</p>
-          <p>Replace placeholder images and contact details with your own.</p>
+        <div className="container-site flex flex-col items-center justify-between gap-3 px-4 py-5 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
+          <p className="max-w-full">© {year} {siteConfig.name}. All rights reserved.</p>
+          <p className="max-w-full">Replace placeholder images and contact details with your own.</p>
         </div>
       </motion.div>
     </footer>

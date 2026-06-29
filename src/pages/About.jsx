@@ -27,8 +27,8 @@ export default function About() {
         breadcrumb="Home / About"
       />
 
-      <section className="container-site py-14 md:py-18">
-        <div className="grid items-start gap-10 lg:grid-cols-2">
+      <section className="container-site py-10 sm:py-14 md:py-16">
+        <div className="grid items-start gap-8 sm:gap-10 lg:grid-cols-2 xl:gap-12">
           <FadeIn direction="left">
             <div>
               <SectionHeading
@@ -66,7 +66,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="border-y border-slate-100 bg-slate-50 py-14">
+      <section className="border-y border-slate-100 bg-slate-50 py-10 sm:py-14">
         <div className="container-site">
           <SectionHeading eyebrow="Timeline" title="How we grew" align="center" />
           <StaggerContainer className="mx-auto max-w-2xl space-y-6">
@@ -84,8 +84,8 @@ export default function About() {
         </div>
       </section>
 
-      <section className="container-site py-14">
-        <div className="grid gap-10 lg:grid-cols-2">
+      <section className="container-site py-10 sm:py-14">
+        <div className="grid gap-8 sm:gap-10 lg:grid-cols-2 xl:gap-12">
           <FadeIn direction="left">
             <div>
               <SectionHeading eyebrow="Mission" title="Care that puts people first" />

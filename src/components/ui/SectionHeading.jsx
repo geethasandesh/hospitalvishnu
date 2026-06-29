@@ -18,10 +18,10 @@ export default function SectionHeading({
     isInView ? fadeUp.visible(delay) : fadeUp.hidden;
 
   return (
-    <div ref={ref} className={`mb-10 md:mb-12 ${alignClass}`}>
+    <div ref={ref} className={`mb-8 sm:mb-10 md:mb-12 ${alignClass}`}>
       {eyebrow && (
         <motion.p
-          className={`mb-2 text-sm font-semibold uppercase tracking-widest ${
+          className={`mb-2 text-xs font-semibold uppercase tracking-widest sm:text-sm ${
             light ? "text-hospital-200" : "text-hospital-600"
           }`}
           initial={fadeUp.hidden}
@@ -31,7 +31,7 @@ export default function SectionHeading({
         </motion.p>
       )}
       <motion.h2
-        className={`font-serif text-3xl font-bold tracking-tight md:text-4xl ${
+        className={`font-serif text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl ${
           light ? "text-white" : "text-slate-900"
         }`}
         initial={fadeUp.hidden}
@@ -41,7 +41,7 @@ export default function SectionHeading({
       </motion.h2>
       {description && (
         <motion.p
-          className={`mt-3 text-base leading-relaxed md:text-lg ${
+          className={`mt-2 text-sm leading-relaxed sm:mt-3 sm:text-base md:text-lg ${
             light ? "text-blue-100" : "text-slate-600"
           }`}
           initial={fadeUp.hidden}

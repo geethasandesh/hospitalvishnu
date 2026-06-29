@@ -4,10 +4,10 @@ import { fadeUp } from "../../lib/motion";
 export default function PageHero({ title, subtitle, breadcrumb }) {
   return (
     <section className="overflow-hidden border-b border-hospital-100 bg-gradient-to-br from-hospital-50 via-white to-white">
-      <div className="container-site py-12 md:py-16">
+      <div className="container-site py-8 sm:py-12 md:py-14 lg:py-16">
         {breadcrumb && (
           <motion.p
-            className="mb-3 text-sm text-hospital-600"
+            className="mb-2 text-xs text-hospital-600 sm:mb-3 sm:text-sm"
             initial={fadeUp.hidden}
             animate={fadeUp.visible(0)}
           >
@@ -15,7 +15,7 @@ export default function PageHero({ title, subtitle, breadcrumb }) {
           </motion.p>
         )}
         <motion.h1
-          className="font-serif text-3xl font-bold tracking-tight text-slate-900 md:text-5xl"
+          className="font-serif text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl md:text-4xl lg:text-5xl"
           initial={fadeUp.hidden}
           animate={fadeUp.visible(0.08)}
         >
@@ -23,7 +23,7 @@ export default function PageHero({ title, subtitle, breadcrumb }) {
         </motion.h1>
         {subtitle && (
           <motion.p
-            className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600"
+            className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600 sm:mt-4 sm:text-lg"
             initial={fadeUp.hidden}
             animate={fadeUp.visible(0.16)}
           >

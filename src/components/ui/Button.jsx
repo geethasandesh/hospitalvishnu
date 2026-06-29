@@ -12,9 +12,9 @@ const buttonStyles = {
 };
 
 const sizes = {
-  sm: "px-4 py-2 text-sm",
-  md: "px-6 py-2.5 text-sm",
-  lg: "px-7 py-3 text-base",
+  sm: "px-3 py-2 text-sm sm:px-4",
+  md: "px-5 py-2.5 text-sm sm:px-6",
+  lg: "px-6 py-3 text-sm sm:px-7 sm:text-base",
 };
 
 export default function Button({
@@ -24,15 +24,17 @@ export default function Button({
   variant = "primary",
   size = "md",
   className = "",
+  fullWidth = false,
   type = "button",
   onClick,
   ...props
 }) {
-  const classes = `inline-flex items-center justify-center rounded-lg font-semibold transition-colors duration-200 ${buttonStyles[variant]} ${sizes[size]} ${className}`;
+  const widthClass = fullWidth ? "w-full" : "";
+  const classes = `inline-flex items-center justify-center rounded-lg font-semibold transition-colors duration-200 ${buttonStyles[variant]} ${sizes[size]} ${widthClass} ${className}`;
 
   if (to) {
     return (
-      <motion.div {...tapScale} className="inline-flex">
+      <motion.div {...tapScale} className={`inline-flex ${fullWidth ? "w-full" : ""}`}>
         <Link to={to} className={classes} onClick={onClick} {...props}>
           {children}
         </Link>

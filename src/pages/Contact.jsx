@@ -14,8 +14,8 @@ export default function Contact() {
         breadcrumb="Home / Contact"
       />
 
-      <section className="container-site py-14 md:py-16">
-        <div className="grid gap-10 lg:grid-cols-2">
+      <section className="container-site py-10 sm:py-14 md:py-16">
+        <div className="grid gap-8 lg:grid-cols-2 lg:gap-10 xl:gap-12">
           <StaggerContainer className="space-y-5" stagger={0.1}>
             <StaggerItem>
               <ContactItem
@@ -73,14 +73,14 @@ export default function Contact() {
 
           <FadeIn direction="right" delay={0.15}>
             <motion.div
-              className="overflow-hidden rounded-2xl border border-slate-100 shadow-sm"
+              className="overflow-hidden rounded-xl border border-slate-100 shadow-sm sm:rounded-2xl"
               whileHover={{ scale: 1.01 }}
               transition={{ duration: 0.3 }}
             >
               <iframe
                 title="Hospital location map"
                 src={siteConfig.contact.mapEmbed}
-                className="aspect-[4/3] w-full border-0 md:aspect-auto md:h-full md:min-h-[420px]"
+                className="aspect-[4/3] min-h-[260px] w-full border-0 sm:min-h-[320px] lg:aspect-auto lg:min-h-[420px]"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
@@ -104,7 +104,7 @@ export default function Contact() {
 function ContactItem({ icon: Icon, title, content, link, linkText }) {
   return (
     <motion.div
-      className="flex gap-4 rounded-2xl border border-slate-100 bg-white p-5 shadow-sm"
+      className="flex gap-3 rounded-xl border border-slate-100 bg-white p-4 shadow-sm sm:gap-4 sm:rounded-2xl sm:p-5"
       whileHover={{ x: 4, boxShadow: "0 8px 20px -6px rgba(37,99,235,0.1)" }}
       transition={{ duration: 0.25 }}
     >

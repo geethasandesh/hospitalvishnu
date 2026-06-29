@@ -39,13 +39,13 @@ export default function Appointments() {
         breadcrumb="Home / Appointments"
       />
 
-      <section className="container-site py-14 md:py-16">
-        <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr]">
+      <section className="container-site py-10 sm:py-14 md:py-16">
+        <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-10 xl:gap-12">
           <AnimatePresence mode="wait">
             {submitted ? (
               <motion.div
                 key="success"
-                className="rounded-2xl border border-green-200 bg-green-50 p-10 text-center"
+                className="rounded-xl border border-green-200 bg-green-50 p-6 text-center sm:rounded-2xl sm:p-10"
                 initial={scaleIn.hidden}
                 animate={scaleIn.visible(0)}
                 exit={{ opacity: 0, scale: 0.95 }}
@@ -89,7 +89,7 @@ export default function Appointments() {
               <motion.form
                 key="form"
                 onSubmit={handleSubmit}
-                className="rounded-2xl border border-slate-100 bg-white p-6 shadow-sm md:p-8"
+                className="rounded-xl border border-slate-100 bg-white p-4 shadow-sm sm:rounded-2xl sm:p-6 md:p-8"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -20 }}
@@ -185,7 +185,7 @@ export default function Appointments() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.4 }}
                 >
-                  <Button type="submit" size="lg" className="mt-6 w-full sm:w-auto">
+                  <Button type="submit" size="lg" fullWidth className="mt-6 sm:w-auto">
                     Submit Request
                   </Button>
                 </motion.div>
@@ -235,7 +235,7 @@ export default function Appointments() {
 }
 
 const inputClass =
-  "w-full rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-800 outline-none transition-colors focus:border-hospital-400 focus:ring-2 focus:ring-hospital-100";
+  "min-h-11 w-full rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-base text-slate-800 outline-none transition-colors focus:border-hospital-400 focus:ring-2 focus:ring-hospital-100 sm:text-sm";
 
 function Field({ label, required, className = "", delay = 0, children }) {
   return (
@@ -257,7 +257,7 @@ function Field({ label, required, className = "", delay = 0, children }) {
 function InfoCard({ title, children }) {
   return (
     <motion.div
-      className="rounded-2xl border border-slate-100 bg-slate-50 p-6"
+      className="rounded-xl border border-slate-100 bg-slate-50 p-5 sm:rounded-2xl sm:p-6"
       whileHover={{ y: -3, boxShadow: "0 8px 20px -6px rgba(37,99,235,0.12)" }}
       transition={{ duration: 0.25 }}
     >

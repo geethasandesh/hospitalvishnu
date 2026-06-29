@@ -11,9 +11,9 @@ export default function DepartmentsPreview() {
   const featured = departments.slice(0, 4);
 
   return (
-    <section className="py-16 md:py-20">
+    <section className="section-y">
       <div className="container-site">
-        <div className="mb-10 flex flex-col items-start justify-between gap-4 md:mb-12 md:flex-row md:items-end">
+        <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:mb-10 md:mb-12 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <SectionHeading
               eyebrow="Our Specialities"
@@ -25,7 +25,7 @@ export default function DepartmentsPreview() {
             <motion.div whileHover={{ x: 4 }}>
               <Link
                 to="/departments"
-                className="inline-flex items-center gap-1 text-sm font-semibold text-hospital-600 hover:text-hospital-700"
+                className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-hospital-600 hover:text-hospital-700"
               >
                 View all departments
                 <ArrowRight className="h-4 w-4" />
@@ -34,7 +34,7 @@ export default function DepartmentsPreview() {
           </FadeIn>
         </div>
 
-        <StaggerContainer className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <StaggerContainer className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
           {featured.map((dept) => (
             <StaggerItem key={dept.id}>
               <DepartmentCard department={dept} />
